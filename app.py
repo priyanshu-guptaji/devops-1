@@ -8,4 +8,4 @@ def home():
 
 @app.route("/health")
 def health():
-    return {"status": "fail"}
+    return {"status": "ok"}
